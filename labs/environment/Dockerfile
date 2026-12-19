@@ -24,3 +24,4 @@ COPY warm_cache.py /tmp/bda/warm_cache.py
 USER vscode
 RUN python /tmp/bda/warm_cache.py
 USER root
+
